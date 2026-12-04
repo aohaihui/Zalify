@@ -27,13 +27,20 @@
         "header": {
           "type": "header",
           "settings": {
-            "show_vendor": true,
+            "show_vendor": false,
             "show_badge": true,
             "show_reviews": true,
             "show_tax_info": false,
             "show_sku": false,
             "show_barcode": false,
             "stick_product_header_on_mobile": true
+          }
+        },
+        "93880648-978b-4d31-9200-dc7244fdc064": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><em>Bundle offers cannot be combined with additional discounts.</em></h2>",
+            "text_style": "body"
           }
         },
         "variant_picker": {
@@ -58,23 +65,15 @@
         "share": {
           "type": "share",
           "settings": {}
-        },
-        "93880648-978b-4d31-9200-dc7244fdc064": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "<p>User Manual： <a href=\"/pages/smart-four-user-manual\" title=\"smart four user manual\"><strong>Click here</strong></a></p>",
-            "text_style": "body"
-          }
         }
       },
       "block_order": [
         "header",
+        "93880648-978b-4d31-9200-dc7244fdc064",
         "variant_picker",
         "buy_buttons",
         "description",
-        "share",
-        "93880648-978b-4d31-9200-dc7244fdc064"
+        "share"
       ],
       "settings": {
         "gallery_style": "slider",
@@ -107,6 +106,8 @@
           "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
           "disabled": true,
           "settings": {
+            "reviews_to_display": "",
+            "default_tab": "automatic",
             "only_photos": false,
             "aggregated": false,
             "limit": 20,
