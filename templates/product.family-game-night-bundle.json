@@ -38,9 +38,8 @@
         },
         "text_i9YCcg": {
           "type": "text",
-          "disabled": true,
           "settings": {
-            "text": "<h2><strong>Get 15% off with code EARLYBIRD15</strong><br/></h2>",
+            "text": "<h2><em>Bundle offers cannot be combined with additional discounts.</em><br/></h2>",
             "text_style": "body"
           }
         },
