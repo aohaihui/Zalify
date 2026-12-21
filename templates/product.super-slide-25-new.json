@@ -38,6 +38,7 @@
         },
         "text_i9YCcg": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<h2>🎄 CHRISTMAS SALE: 15% OFF — CODE XMAS15<br/></h2>",
             "text_style": "body"
